@@ -1,5 +1,7 @@
 # Spring AI Replicate Integration
 
+**Not actively maintained. Built for Spring AI 1.1. Forks and new maintainers welcome.**
+
 📖 **[Documentation](https://springaicommunity.mintlify.app/projects/incubating/spring-ai-replicate)**
 
 This project provides Spring AI integration for [Replicate.com](https://replicate.com), enabling access to hundreds of AI models for text generation, image/video/audio generation, embeddings, classification, and more.
